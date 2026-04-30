@@ -1,0 +1,18 @@
+{
+  "name": "plan-b-proxy",
+  "version": "1.0.0",
+  "description": "KTO + KMA API proxy for Plan B Router",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

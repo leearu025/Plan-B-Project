@@ -41,3 +41,7 @@ app-example
 # generated native folders
 /ios
 /android
+
+# --- 플랜 B 라우터 패치용 보안 설정 추가 ---
+.env
+server/.env
